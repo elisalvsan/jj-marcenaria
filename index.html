@@ -68,23 +68,14 @@
         <section id="trabalhos" class="galeria-bg">
             <div class="wrap">
                 <h2>Trabalhos entregues</h2>
-                <div class="galeria">
-                    <div class="foto" style="--img: url('../img/painel-tv.jpeg'); --c: #b8895a"><span>Painel de
-                            TV</span></div>
-                    <div class="foto" style="--img:url('../img/guarda-roupa-1.jpeg');--c:#cdbfae"><span>Guarda-roupa
-                            planejado</span></div>
-                    <div class="foto" style="--img:url('../img/armario-1.jpeg');--c:#d8d4cc"><span>Armario de
-                            Cozinha</span>
-                    </div>
-                    <div class="foto" style="--img:url('../img/cozinha-planejada-1.jpeg');--c:#b8895a"><span>Cozinha
-                            Planejada</span>
-                    </div>
-                    <div class="foto" style="--img: url('../img/rack.jpg');--c:#2F5D78"><span>Rack planejado</span>
-                    </div>
-                    <div class="foto" style="--img:url('../img/quarto-planejado-1.jpeg');--c:#cfc9c0"><span>Quarto
-                            planejado</span>
-                    </div>
+                <div class="galeria" id="galeria">
                 </div>
+                <dialog id="caixa">
+                    <form method="dialog">
+                        <button class="fechar" arial-label="Fechar">X</button>
+                        <div id="caixa-conteudo"></div>
+                    </form>
+                </dialog>
                 <p class="galeria-nota">Veja mais projetos no <a href="https://www.instagram.com/jjmarcenariajp"
                         target="_blank" rel="noopener">Instagram @jjmarcenariajp</a>.</p>
             </div>
@@ -140,6 +131,7 @@
     </footer>
 
     <script src="src/js/main.js" defer></script>
+    <script src="src/js/galeria.js" defer></script>
 </body>
 
 </html>
